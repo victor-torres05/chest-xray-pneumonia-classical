@@ -1,0 +1,32 @@
+== Imagens por pasta (normal / pneumonia / total) ==
+train: 1341 / 3875 / 5216
+val: 8 / 8 / 16
+test: 234 / 390 / 624
+Total: 5856 (descrição do Kaggle: 5863; diferença: 7)
+Treino+validação: normal 1349 (ref. 1349), pneumonia 3883 (ref. 3883), bacteriana 2538 (ref. 2538), viral 1345 (ref. 1345)
+
+== Pacientes (normal / pneumonia / total) ==
+train: 1211 / 2443 / 3654
+val: 8 / 7 / 15
+test: 225 / 203 / 428
+Pacientes únicos (ID no nome do arquivo): 4097
+Arquivos sem ID reconhecido: 0
+
+== Vazamento: pacientes em mais de uma pasta ==
+train e val: 0 (normal: 0, bacteriana: 0, viral: 0)
+train e test: 0 (normal: 0, bacteriana: 0, viral: 0)
+val e test: 0 (normal: 0, bacteriana: 0, viral: 0)
+
+== Imagens por paciente (para decidir se a validação cruzada precisa agrupar por paciente) ==
+train: 643 de 3654 pacientes com mais de 1 imagem (máx. 30)
+val: 1 de 15 pacientes com mais de 1 imagem (máx. 2)
+test: 82 de 428 pacientes com mais de 1 imagem (máx. 9)
+
+== Formato das imagens ==
+Extensões: {'.jpeg': 5856}
+Canais: {1: 5573, 3: 283}
+Tipo de dado: {'uint8': 5856}
+Não lidas: 0
+Altura (mín / mediana / máx): 127 / 888 / 2713
+Largura (mín / mediana / máx): 384 / 1281 / 2916
+Imagens com lado menor que 256 px (ampliadas no redimensionamento): 58

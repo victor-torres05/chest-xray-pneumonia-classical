@@ -1,0 +1,11 @@
+Teste: 624 imagens, 428 pacientes
+Desenvolvimento: 5232 imagens
+Bootstrap por paciente: 1000 válidas, 0 descartadas, semente 42
+
+       modelo  sensibilidade  sensibilidade_ic_inf  sensibilidade_ic_sup  especificidade  especificidade_ic_inf  especificidade_ic_sup    auc  auc_ic_inf  auc_ic_sup  acuracia  acuracia_ic_inf  acuracia_ic_sup
+svm_combinado         0.8974                0.8689                0.9249          0.6538                 0.5942                 0.7117 0.8350      0.8001      0.8678    0.8061           0.7757           0.8348
+ rf_combinado         0.9103                0.8866                0.9354          0.6068                 0.5410                 0.6707 0.8752      0.8484      0.9005    0.7965           0.7651           0.8276
+      svm_lbp         0.8744                0.8429                0.9038          0.6282                 0.5636                 0.6942 0.8266      0.7925      0.8609    0.7821           0.7487           0.8132
+       rf_lbp         0.9128                0.8844                0.9390          0.5812                 0.5164                 0.6500 0.8541      0.8240      0.8846    0.7885           0.7537           0.8223
+     svm_glcm         0.8615                0.8279                0.8942          0.6368                 0.5746                 0.7018 0.8141      0.7765      0.8473    0.7772           0.7437           0.8090
+      rf_glcm         0.8974                0.8680                0.9251          0.4957                 0.4351                 0.5628 0.8377      0.8069      0.8661    0.7468           0.7110           0.7825

@@ -1,0 +1,15 @@
+Imagens usadas: 5232; pacientes: 3669
+Nenhum paciente em duas partições: OK; todas as imagens em exatamente uma partição: OK
+
+Por partição:
+      imagens  pacientes  pct_pneumonia
+fold                                   
+0        1047        735           74.2
+1        1047        735           74.2
+2        1046        733           74.3
+3        1046        734           74.2
+4        1046        732           74.2
+
+Teste de fumaça (SVM RBF, C=1, gamma=0,01, 15 características; NÃO é resultado final):
+AUC por partição: 0.9326, 0.9433, 0.9401, 0.9429, 0.9358
+AUC média ± dp: 0.9389 ± 0.0047

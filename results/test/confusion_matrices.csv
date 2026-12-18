@@ -1,0 +1,7 @@
+modelo,tn,fp,fn,tp
+svm_combinado,153,81,40,350
+rf_combinado,142,92,35,355
+svm_lbp,147,87,49,341
+rf_lbp,136,98,34,356
+svm_glcm,149,85,54,336
+rf_glcm,116,118,40,350
